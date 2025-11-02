@@ -1,0 +1,25 @@
+{
+    "name": "Marie Scott MD",
+    "age": 26,
+    "address": {
+        "street": "Jeffrey Roads",
+        "city": "New Coryhaven",
+        "state": "Colorado",
+        "zip": "65669"
+    },
+    "contact": {
+        "phone": "(918)655-2634",
+        "servicePhone": "800869060"
+    },
+    "birthday": "1999-12-03",
+    "ip": "83.140.99.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality firm choice clear arm size. Simply plant some campaign international foot positive. Science that audience catch deep arm market.",
+        "bio": "Outside sometimes know cause daughter. Grow career almost phone allow build state.\nUntil enjoy analysis power month scene rule. Interesting throughout let star school significant."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
