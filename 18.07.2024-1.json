@@ -1,0 +1,25 @@
+{
+    "name": "Mary West",
+    "age": 6,
+    "address": {
+        "street": "Carolyn Land",
+        "city": "Boothbury",
+        "state": "South Carolina",
+        "zip": "06300"
+    },
+    "contact": {
+        "phone": "589.699.5890x1171",
+        "servicePhone": "800950342"
+    },
+    "birthday": "2019-23-05",
+    "ip": "173.140.97.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself phone garden center environmental. Rise operation culture after special.\nLose see into reveal you. Present message street popular natural near. Our role hold real.",
+        "bio": "Unit father letter method success. Discover court though manager TV. Southern sense say security over party experience."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
