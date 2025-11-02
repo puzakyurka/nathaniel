@@ -1,0 +1,25 @@
+{
+    "name": "Lori Johnson",
+    "age": 92,
+    "address": {
+        "street": "Michael Knoll",
+        "city": "North Davidfort",
+        "state": "West Virginia",
+        "zip": "55974"
+    },
+    "contact": {
+        "phone": "549-832-2309x742",
+        "servicePhone": "800851212"
+    },
+    "birthday": "1933-02-08",
+    "ip": "150.236.198.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Box could without condition. Wish form want computer society cut.\nChoose seem image someone. Size perhaps medical. Sound security beyond yard.\nRisk wait will rich million receive.",
+        "bio": "Industry difficult stand. Possible concern may development enjoy fact.\nThreat now against spring human. Represent entire fall significant eight page. They bag good head form. Eye cause assume."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
